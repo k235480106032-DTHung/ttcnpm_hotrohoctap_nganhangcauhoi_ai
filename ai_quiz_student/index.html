@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hệ thống học tập thích ứng AI - Cổng Sinh viên</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f4f6f9; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .grid { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+        .card { background: #fff; padding: 20px; border-radius: 8px; width: 260px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card h3 { margin-top: 0; color: #007bff; }
+        .tag { display: inline-block; background: #e9ecef; padding: 4px 8px; border-radius: 4px; font-size: 12px; margin-bottom: 15px; }
+        .btn { display: inline-block; width: 100%; text-align: center; padding: 10px 0; background: #28a745; color: #fff; text-decoration: none; border-radius: 5px; font-weight: bold; }
+        .btn:hover { background: #218838; }
+        .btn-disabled { background: #6c757d; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Cổng Ôn Tập Sinh Viên (Tích hợp AI)</h1>
+        <p>Chọn môn học và bài kiểm tra để bắt đầu luyện tập</p>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Cơ sở dữ liệu</h3>
+            <span class="tag">3 câu • 15 phút • Demo</span>
+            <p>Ôn tập Chương 1: Khóa chính, truy vấn SQL và mối quan hệ giữa các bảng.</p>
+            <a href="exam.html" class="btn">Vào thi ngay</a>
+        </div>
+
+        <div class="card">
+            <h3>Nhập môn Lập trình</h3>
+            <span class="tag">Đang cập nhật</span>
+            <p>Ôn tập biến, vòng lặp, mảng và hàm cơ bản.</p>
+            <a href="#" class="btn btn-disabled" onclick="alert('Đề thi môn này đang chờ AI sinh câu hỏi!'); return false;">Chưa mở</a>
+        </div>
+
+        <div class="card">
+            <h3>Mạng máy tính</h3>
+            <span class="tag">Đang cập nhật</span>
+            <p>Ôn tập mô hình OSI, TCP/IP và địa chỉ IP.</p>
+            <a href="#" class="btn btn-disabled" onclick="alert('Đề thi môn này đang chờ AI sinh câu hỏi!'); return false;">Chưa mở</a>
+        </div>
+    </div>
+</body>
+</html>
